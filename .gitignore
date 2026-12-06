@@ -1,0 +1,22 @@
+# Android / build
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+*.apk
+*.aab
+*.jks
+*.keystore
+# Secrets
+.env
+.env.*
+!.env.example
+# Private content must live outside this repository
+/private/
+/campaigns/
+/user-data/
+/backups/
+/imports/
+*.log
+.DS_Store

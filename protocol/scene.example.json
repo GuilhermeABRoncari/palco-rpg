@@ -1,0 +1,35 @@
+{
+  "protocolVersion": 0,
+  "sceneId": "demo-room",
+  "revision": 1,
+  "canvas": {
+    "width": 1280,
+    "height": 720
+  },
+  "layers": [
+    {
+      "id": "background",
+      "assetId": "demo-background",
+      "kind": "image",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1,
+      "zIndex": 0,
+      "opacity": 1,
+      "visible": true
+    },
+    {
+      "id": "character",
+      "assetId": "demo-character",
+      "kind": "image",
+      "x": 0.62,
+      "y": 0.2,
+      "width": 0.25,
+      "height": 0.75,
+      "zIndex": 1,
+      "opacity": 1,
+      "visible": true
+    }
+  ]
+}
